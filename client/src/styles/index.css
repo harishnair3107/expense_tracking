@@ -1,0 +1,13 @@
+/* Global styles are now managed in src/styles/global.css and variables.css */
+@import './variables.css';
+@import './global.css';
+
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+}
